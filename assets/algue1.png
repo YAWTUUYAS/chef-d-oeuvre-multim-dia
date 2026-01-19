@@ -1,0 +1,9 @@
+
+<svg xmlns="http://www.w3.org/2000/svg" width="80" height="250" viewBox="0 0 80 250">
+  <path d="M40 250 C 40 180, 40 120, 40 40"
+        stroke="#2ecc71"
+        stroke-width="12"
+        fill="none"
+        stroke-linecap="round"
+        opacity="0.75"/>
+</svg>
