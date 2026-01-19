@@ -27,9 +27,6 @@ running = True
 while running:
     etime = clock.tick(60) / 1000.0
     time_now = time.time() - start_time
-
-    # ON SUPPRIME LA BOUCLE D'ÉVÉNEMENTS ICI
-    # C'est scene_frame qui va gérer le QUIT et le CLIC
     
     if not scene_frame(context, time_now, etime, loops):
         running = False

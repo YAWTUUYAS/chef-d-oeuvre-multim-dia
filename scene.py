@@ -27,7 +27,7 @@ class Scene:
         self.btn_center = (context.width - 50, 50)
         
         try:
-            # On charge les fichiers SVG générés par ton script assets
+            # On charge les fichiers SVG générés
             # Notion vue dans le TP3/SVG pour la structure et TP2 pour le chargement
             self.help_idle = pygame.image.load("assets/help_idle.svg")
             self.help_active = pygame.image.load("assets/help_active.svg")
